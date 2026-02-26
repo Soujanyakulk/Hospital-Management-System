@@ -1,0 +1,134 @@
+{
+  "users": [
+    {
+      "name": "Admin",
+      "email": "admin@hospital.com",
+      "password": "admin123",
+      "role": "admin",
+      "id": 0
+    },
+    {
+      "name": "doc1",
+      "email": "doc1@test.com",
+      "password": "1234",
+      "role": "doctor",
+      "id": 1
+    },
+    {
+      "name": "pat1",
+      "email": "pat1@test.com",
+      "password": "1234",
+      "role": "patient",
+      "id": 2
+    },
+    {
+      "name": "Joy",
+      "email": "joy@gmail.com",
+      "password": "joy123",
+      "role": "doctor",
+      "id": 3
+    },
+    {
+      "name": "Abc",
+      "email": "Abc@gmail.com",
+      "password": "abc123",
+      "role": "patient",
+      "id": 4
+    },
+    {
+      "name": "soukhya",
+      "email": "sou@gmail.com",
+      "password": "sou123",
+      "role": "patient",
+      "id": 5
+    },
+    {
+      "name": "sakshi",
+      "email": "sakshi@gmail.com",
+      "password": "sakshi123",
+      "role": "patient",
+      "id": 6
+    }
+  ],
+  "doctors": [
+    {
+      "name": "raju",
+      "specialization": "cardiologist",
+      "email": "raju@gmail.com",
+      "id": 2
+    },
+    {
+      "userId": 3,
+      "name": "Joy",
+      "email": "joy@gmail.com",
+      "specialization": "physiotherapist",
+      "id": 4
+    }
+  ],
+  "patients": [
+    {
+      "userId": 2,
+      "name": "pat1",
+      "age": "78",
+      "gender": "Male",
+      "phone": "9999999999",
+      "id": 1
+    },
+    {
+      "name": "annie",
+      "age": "30",
+      "gender": "Female",
+      "phone": "8618026151",
+      "id": 2
+    },
+    {
+      "userId": 4,
+      "name": "Abc",
+      "age": "50",
+      "gender": "Female",
+      "phone": "9547896541",
+      "id": 3
+    },
+    {
+      "userId": 5,
+      "name": "soukhya",
+      "age": "15",
+      "gender": "Female",
+      "phone": "9874589685",
+      "id": 4
+    },
+    {
+      "userId": 6,
+      "name": "sakshi",
+      "age": "18",
+      "gender": "Female",
+      "phone": "7897897892",
+      "id": 5
+    }
+  ],
+  "appointments": [
+    {
+      "doctorId": 2,
+      "doctorName": "raju",
+      "patientId": 6,
+      "patientName": "sakshi",
+      "date": "2026-02-26",
+      "time": "13:30",
+      "status": "Completed",
+      "id": 1
+    }
+  ],
+  "bills": [
+    {
+      "appointmentId": 1,
+      "patientId": 6,
+      "patientName": "sakshi",
+      "doctorName": "raju",
+      "amount": 20000,
+      "status": "Paid",
+      "createdDate": "2026-02-25",
+      "paidDate": "2026-02-25",
+      "id": 1
+    }
+  ]
+}
